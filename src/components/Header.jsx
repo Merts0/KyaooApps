@@ -4,11 +4,13 @@ import './Header.css'
 function Header() {
   return (
     <header className="header">
+      <div className="header-glow"></div>
       <div className="header-content">
-        <div className="logo-section">
-          <h1 className="logo">Kyaoo</h1>
-          <p className="tagline">Oyunlar & Uygulamalar</p>
-        </div>
+        <h1 className="header-title">
+          <span className="kyaoo-text">KYAOO</span>
+          <span className="studio-badge">STUDIO</span>
+        </h1>
+        <p className="header-tagline">Yaratıcılık × Teknoloji</p>
       </div>
     </header>
   )

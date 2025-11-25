@@ -1,33 +1,75 @@
 .product-card {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 16px;
-  padding: 32px;
-  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  transition: all 300ms ease-in-out;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 320px;
+}
+
+.product-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 300ms ease-in-out;
+  pointer-events: none;
 }
 
 .product-card:hover {
-  transform: translateY(-4px);
-  background: rgba(255, 255, 255, 0.15);
-  border-color: rgba(255, 255, 255, 0.3);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 20px 50px rgba(139, 92, 246, 0.2);
+}
+
+.product-card:hover::before {
+  opacity: 1;
+}
+
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
 }
 
 .product-icon {
-  font-size: 4rem;
-  text-align: center;
-  margin-bottom: 8px;
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.product-category {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.2) 0%, rgba(168, 85, 247, 0.1) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #a78bfa;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .product-info {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 1rem;
+  position: relative;
+  z-index: 1;
 }
 
 .product-name {
@@ -39,61 +81,78 @@
 }
 
 .product-description {
-  font-size: 1rem;
-  color: rgba(255, 255, 255, 0.8);
-  line-height: 1.5;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
   margin: 0;
 }
 
-.product-category {
-  display: inline-block;
-  padding: 6px 12px;
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 20px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #ffffff;
-  align-self: flex-start;
+.product-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: auto;
+  opacity: 0.8;
+  transition: opacity 300ms ease-in-out;
+  position: relative;
+  z-index: 1;
 }
 
-.privacy-button {
+.product-actions.visible {
+  opacity: 1;
+}
+
+.action-button {
+  padding: 0.75rem 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 250ms ease-in-out;
   display: flex;
   align-items: center;
+  gap: 0.5rem;
+  flex: 1;
   justify-content: center;
-  gap: 8px;
-  padding: 14px 24px;
-  background: rgba(255, 255, 255, 0.9);
-  color: #764ba2;
-  border: none;
-  border-radius: 12px;
-  font-size: 1rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
 }
 
-.privacy-button:hover {
-  background: #ffffff;
+.action-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.action-button:hover {
+  background: rgba(139, 92, 246, 0.2);
+  border-color: rgba(139, 92, 246, 0.5);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
 }
 
-.privacy-button:active {
+.action-button:active {
   transform: translateY(0);
 }
 
-.privacy-icon {
-  width: 20px;
-  height: 20px;
+.privacy-btn {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  border-color: #8b5cf6;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+}
+
+.privacy-btn:hover {
+  background: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4);
 }
 
 @media (max-width: 768px) {
   .product-card {
-    padding: 24px;
+    padding: 1.5rem;
+    min-height: 280px;
   }
 
   .product-icon {
-    font-size: 3rem;
+    font-size: 2.5rem;
   }
 
   .product-name {
@@ -102,5 +161,10 @@
 
   .product-description {
     font-size: 0.9rem;
+  }
+
+  .action-button {
+    padding: 0.65rem 1.25rem;
+    font-size: 0.85rem;
   }
 }
