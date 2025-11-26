@@ -13,22 +13,22 @@ function Hero() {
     <section className="hero">
       <div className="hero-container">
         <div className="hero-content">
-          <div className="hero-badge">Yaratıcı Oyun & Uygulama Geliştirme</div>
+          <div className="hero-badge">Creative Game & App Development</div>
           <h1 className="hero-title">
             Kyaoo <span className="gradient-text">Studio</span>
           </h1>
           <p className="hero-subtitle">
-            Yüksek kaliteli oyun ve uygulamalar geliştiriyoruz. Modern teknoloji ve yaratıcılığın buluştuğu yer.
+            We create high-quality games and applications. Where modern technology meets creativity.
           </p>
           <div className="hero-buttons">
             <button className="btn btn-primary" onClick={() => scrollToSection('games')}>
-              Oyunları Keşfet
+              Explore Games
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M5 12h14M12 5l7 7-7 7"/>
               </svg>
             </button>
             <button className="btn btn-secondary" onClick={() => scrollToSection('contact')}>
-              İletişime Geç
+              Get In Touch
             </button>
           </div>
         </div>
@@ -36,7 +36,7 @@ function Hero() {
         <div className="hero-visual">
           <div className="floating-card floating-1">
             <div className="card-icon">🎮</div>
-            <div className="card-label">Oyun Dev</div>
+            <div className="card-label">Game Dev</div>
           </div>
           <div className="floating-card floating-2">
             <div className="card-icon">📱</div>
@@ -51,7 +51,7 @@ function Hero() {
       </div>
 
       <div className="scroll-indicator">
-        <span>Aşağı Kaydır</span>
+        <span>Scroll Down</span>
         <div className="scroll-icon">
           <span></span>
         </div>

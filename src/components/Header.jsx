@@ -10,7 +10,7 @@ function Header() {
           <span className="kyaoo-text">KYAOO</span>
           <span className="studio-badge">STUDIO</span>
         </h1>
-        <p className="header-tagline">Yaratıcılık × Teknoloji</p>
+        <p className="header-tagline">Creativity × Technology</p>
       </div>
     </header>
   )

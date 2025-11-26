@@ -14,8 +14,8 @@ function App() {
     {
       id: 1,
       name: 'AshBall',
-      description: 'Heyecan verici aksiyonlu oyun deneyimi. Engelleri aşarak yüksek puanlar kazanın.',
-      category: 'Oyun',
+      description: 'Thrilling action-packed gaming experience. Beat the obstacles and earn high scores.',
+      category: 'Game',
       icon: '🎮',
       key: 'ashball'
     }
@@ -24,11 +24,11 @@ function App() {
   const apps = [
     {
       id: 2,
-      name: 'QRift',
-      description: 'Hızlı, güvenli ve kullanıcı dostu QR kod okuyucu ve oluşturucu.',
-      category: 'Uygulama',
-      icon: '📱',
-      key: 'qrift'
+      name: 'Lunire',
+      description: 'A reading and writing platform to discover stories, publish content, and earn rewards.',
+      category: 'App',
+      icon: '📖',
+      key: 'lunire'
     }
   ]
 
@@ -49,8 +49,8 @@ function App() {
       <main className="main-content">
         <section className="products-section" id="games">
           <div className="section-header">
-            <h2 className="section-title">🎮 Oyunlar</h2>
-            <p className="section-subtitle">Keyifli oyun deneyimleri sizi bekliyor</p>
+            <h2 className="section-title">🎮 Games</h2>
+            <p className="section-subtitle">Amazing gaming experiences await you</p>
           </div>
           <div className="products-grid">
             {games.map(game => (
@@ -65,8 +65,8 @@ function App() {
 
         <section className="products-section" id="apps">
           <div className="section-header">
-            <h2 className="section-title">📱 Uygulamalar</h2>
-            <p className="section-subtitle">İşleri basitleştiren modern uygulamalar</p>
+            <h2 className="section-title">📱 Apps</h2>
+            <p className="section-subtitle">Modern applications that simplify your life</p>
           </div>
           <div className="products-grid">
             {apps.map(app => (
@@ -81,26 +81,26 @@ function App() {
 
         <section className="about-section" id="about">
           <div className="about-content">
-            <h2>Kyaoo Hakkında</h2>
+            <h2>About Kyaoo</h2>
             <p>
-              Kyaoo Studio, oyun ve uygulama geliştirmede uzmanlaşmış bir yaratıcı ekiptir. Yüksek kalite,
-              inovativ tasarım ve kullanıcı deneyimine odaklanarak ürünler geliştiriyoruz.
+              Kyaoo Studio is a creative team specialized in game and app development. We focus on high quality,
+              innovative design, and exceptional user experiences to create products that stand out.
             </p>
             <div className="values-grid">
               <div className="value-card">
                 <div className="value-icon">🚀</div>
-                <h3>Yenilik</h3>
-                <p>En son teknolojileri kullanarak ileri sosyal ürünler oluşturuyoruz</p>
+                <h3>Innovation</h3>
+                <p>We leverage cutting-edge technologies to create next-generation products</p>
               </div>
               <div className="value-card">
                 <div className="value-icon">✨</div>
-                <h3>Kalite</h3>
-                <p>Her detaya özen göstererek kusursuz deneyimler sunuyoruz</p>
+                <h3>Quality</h3>
+                <p>We pay meticulous attention to every detail to deliver flawless experiences</p>
               </div>
               <div className="value-card">
                 <div className="value-icon">🎯</div>
-                <h3>Odak</h3>
-                <p>Kullanıcı ihtiyaçlarını merkeze alarak ürünler tasarlıyoruz</p>
+                <h3>Focus</h3>
+                <p>We design products with user needs at the center of everything we do</p>
               </div>
             </div>
           </div>
@@ -108,16 +108,16 @@ function App() {
 
         <section className="contact-section" id="contact">
           <div className="contact-content">
-            <h2>İletişime Geçin</h2>
-            <p>Sorularınız, geri bildiriminiz veya iş ortaklığı için bizimle iletişime geçin.</p>
+            <h2>Get In Touch</h2>
+            <p>Have questions, feedback, or partnership opportunities? We'd love to hear from you.</p>
             <div className="contact-info">
               <div className="contact-item">
-                <span className="contact-label">E-posta</span>
-                <a href="mailto:hello@kyaoo.com">hello@kyaoo.com</a>
+                <span className="contact-label">Email</span>
+                <a href="mailto:8kyaoo@gmail.com">8kyaoo@gmail.com</a>
               </div>
               <div className="contact-item">
                 <span className="contact-label">Web</span>
-                <a href="https://kyaoo.com" target="_blank" rel="noopener noreferrer">kyaoo.com</a>
+                <a href="https://kyaoo.net" target="_blank" rel="noopener noreferrer">kyaoo.net</a>
               </div>
             </div>
           </div>
@@ -126,7 +126,7 @@ function App() {
 
       <footer className="footer">
         <div className="footer-content">
-          <p>&copy; 2024 Kyaoo Studio. Tüm hakları saklıdır.</p>
+          <p>&copy; 2024 Kyaoo Studio. All rights reserved.</p>
         </div>
       </footer>
 

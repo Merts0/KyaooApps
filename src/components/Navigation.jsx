@@ -41,16 +41,16 @@ function Navigation() {
 
         <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
           <li>
-            <button onClick={() => scrollToSection('games')}>Oyunlar</button>
+            <button onClick={() => scrollToSection('games')}>Games</button>
           </li>
           <li>
-            <button onClick={() => scrollToSection('apps')}>Uygulamalar</button>
+            <button onClick={() => scrollToSection('apps')}>Apps</button>
           </li>
           <li>
-            <button onClick={() => scrollToSection('about')}>Hakkında</button>
+            <button onClick={() => scrollToSection('about')}>About</button>
           </li>
           <li>
-            <button onClick={() => scrollToSection('contact')}>İletişim</button>
+            <button onClick={() => scrollToSection('contact')}>Contact</button>
           </li>
         </ul>
       </div>
